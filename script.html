@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MG 與 SAAB 15 分鐘雙講者逐字講稿｜第 4 組</title>
+<style>
+  :root {
+    --espresso: #2C221E;
+    --walnut: #5C4033;
+    --gold: #A65E14;
+    --crimson: #8E1B22;
+    --ink: #1F1B18;
+    --taupe: #635B54;
+    --ivory: #FFFDF9;
+    --canvas: #FAF6F0;
+    --sand: #F3ECE4;
+    --gold-tint: #FBF2E3;
+    --rose-tint: #FBECEB;
+    --border: #DDD4C8;
+    --font-sans: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", "Segoe UI", sans-serif;
+    --font-mono: "Bahnschrift", "Calibri", "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+  }
+  .top-hero {
+    background: var(--espresso);
+    color: #FFFDF9;
+    border-bottom: 4px solid var(--gold);
+    padding: 24px 20px 22px;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 18px; }
+  .kicker { font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #FBF2E3; margin-bottom: 6px; }
+  h1 { margin: 0 0 8px; font-size: clamp(22px, 3vw, 30px); line-height: 1.28; }
+  .meta { font-size: 14px; color: #DDD4C8; margin: 0 0 12px; }
+  .nav-links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .nav-links a {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 13.5px;
+    font-weight: 700;
+    text-decoration: none;
+    background: var(--gold);
+    color: #FFFDF9;
+  }
+  .nav-links a.alt { background: rgba(255,253,249,0.14); border: 1px solid rgba(255,253,249,0.28); }
+
+  main { padding: 22px 0 48px; }
+  .summary-box {
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--espresso);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin-bottom: 22px;
+  }
+  .summary-box h2 { margin: 0 0 10px; font-size: 18px; color: var(--espresso); }
+  table.toc { width: 100%; border-collapse: collapse; font-size: 14px; }
+  table.toc th { background: var(--espresso); color: #FFFDF9; padding: 7px 9px; text-align: left; }
+  table.toc td { padding: 6.5px 9px; border-bottom: 1px solid var(--border); }
+  table.toc tr:nth-child(even) { background: var(--sand); }
+  table.toc a { color: var(--gold); font-weight: 700; text-decoration: none; }
+  .num { font-family: var(--font-mono); white-space: nowrap; }
+
+  .slide-card {
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--espresso);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 10px rgba(44, 34, 30, 0.05);
+  }
+  .slide-card.sp-b { border-left-color: var(--gold); }
+  .card-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+  .slide-tag {
+    display: inline-block;
+    background: var(--espresso);
+    color: #FFFDF9;
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 2px 9px;
+    border-radius: 4px;
+    margin-right: 6px;
+  }
+  .time-tag {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--taupe);
+    margin-right: 6px;
+  }
+  .sp-tag {
+    display: inline-block;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: var(--sand);
+    color: var(--espresso);
+    border: 1px solid var(--border);
+  }
+  .sp-tag.sp-b { background: var(--gold-tint); color: var(--gold); border-color: var(--gold); }
+  .char-tag { font-family: var(--font-mono); font-size: 12.5px; color: var(--taupe); }
+  .s-title { margin: 0 0 10px; font-size: 19px; color: var(--espresso); line-height: 1.32; }
+  .cue-box {
+    background: var(--gold-tint);
+    border-left: 3.5px solid var(--gold);
+    border-radius: 5px;
+    padding: 7px 11px;
+    font-size: 13.8px;
+    color: var(--walnut);
+    margin-bottom: 11px;
+  }
+  .script-txt { margin: 0; font-size: 16.5px; line-height: 1.82; color: var(--ink); }
+
+  .qa-box {
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--crimson);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-top: 26px;
+  }
+  .qa-box h2 { margin: 0 0 12px; font-size: 19px; color: var(--crimson); }
+  .qa-item { border-bottom: 1px dashed var(--border); padding: 10px 0; }
+  .qa-item:last-child { border-bottom: none; }
+  .qa-q { font-size: 15.5px; font-weight: 700; color: var(--crimson); margin-bottom: 5px; }
+  .qa-a { margin: 0; font-size: 15px; line-height: 1.68; }
+
+  @media print {
+    .nav-links { display: none !important; }
+    .slide-card { break-inside: avoid; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<header class="top-hero">
+  <div class="wrap">
+    <div class="kicker">國立臺北商業大學 財務金融研究所 ｜ 115-1 企業暨無形資產評價期末簡報（第 4 組）</div>
+    <h1>MG 與 SAAB 被中國收購後之價值轉變｜15 分鐘雙講者逐字講稿</h1>
+    <p class="meta">講者 A：11532016 林士鈞（Slide 01–08，8 分鐘）｜講者 B：11532020 葉鴻華（Slide 09–15，7 分鐘）｜總字數約 4,426 字（均速約 295 字／分）</p>
+    <div class="nav-links">
+      <a href="./ppt.html">開啟 15 頁無按鍵全螢幕簡報 PPT →</a>
+      <a class="alt" href="./index.html">返回完整互動研究報告</a>
+      <a class="alt" href="#qa-defense">跳至教授 Q&amp;A 五道防線</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="summary-box">
+    <h2>15 分鐘雙講者節奏總覽（點擊頁碼快速跳轉）</h2>
+    <table class="toc">
+      <thead><tr><th>頁碼</th><th>預估時間</th><th>講者</th><th>投影片主題</th></tr></thead>
+      <tbody><tr><td class="num"><a href="#s01">Slide 01</a></td><td class="num">00:00–01:00</td><td><span class="sp-tag sp-a">林士鈞</span></td><td>開場與核心結論｜封面與買方核心裁決</td></tr><tr><td class="num"><a href="#s02">Slide 02</a></td><td class="num">01:00–02:00</td><td><span class="sp-tag sp-a">林士鈞</span></td><td>執行摘要｜買方五大檢驗支柱與 9.2 / 10 計分依據</td></tr><tr><td class="num"><a href="#s03">Slide 03</a></td><td class="num">02:00–03:00</td><td><span class="sp-tag sp-a">林士鈞</span></td><td>壹、收購架構與公開對價｜破產清算切離 £14–16 億舊債與歷次公開交易價</td></tr><tr><td class="num"><a href="#s04">Slide 04</a></td><td class="num">03:00–04:00</td><td><span class="sp-tag sp-a">林士鈞</span></td><td>貳、評價準則與辨認｜四大基準日、70/30 雙法配置與無形資產三道辨認關卡</td></tr><tr><td class="num"><a href="#s05">Slide 05</a></td><td class="num">04:00–05:00</td><td><span class="sp-tag sp-a">林士鈞</span></td><td>貳、財報常規化與實銷｜常規化剝離合資油車雜訊：MG 歐英累計破百萬輛實銷</td></tr><tr><td class="num"><a href="#s06">Slide 06</a></td><td class="num">05:00–06:00</td><td><span class="sp-tag sp-a">林士鈞</span></td><td>貳、折現率五步推導｜七強去槓桿與修正 Tesla 偏誤：建立 7.66% WACC 與 8.66% 商標折現門檻</td></tr><tr><td class="num"><a href="#s07">Slide 07</a></td><td class="num">06:00–07:00</td><td><span class="sp-tag sp-a">林士鈞</span></td><td>參、收益法 RfR 與 TAB｜收益法 RfR 與 15 年 TAB 稅盾拆解：267.22 億至 309.67 億</td></tr><tr><td class="num"><a href="#s08">Slide 08</a></td><td class="num">07:00–08:00</td><td><span class="sp-tag sp-a">林士鈞</span></td><td>參、PPA 與雙法驗證（交棒）｜IFRS 3 PPA 五層風險階梯與 70/30 雙法收斂驗證</td></tr><tr><td class="num"><a href="#s09">Slide 09</a></td><td class="num">08:00–09:00</td><td><span class="sp-tag sp-b">葉鴻華</span></td><td>參、三率勾稽與外部對標｜公開收購價實算三率（IRR・WACC・WARA）與外部對標</td></tr><tr><td class="num"><a href="#s10">Slide 10</a></td><td class="num">09:00–10:00</td><td><span class="sp-tag sp-b">葉鴻華</span></td><td>肆、品牌與價值鏈重組｜百年 MG 完勝自創 Roewe：留英設計搭配中國三電製造</td></tr><tr><td class="num"><a href="#s11">Slide 11</a></td><td class="num">10:00–11:00</td><td><span class="sp-tag sp-b">葉鴻華</span></td><td>肆、市場法反事實評價｜不買 MG 改為自創自研將多燒 172.9 億，研發端明顯少花錢</td></tr><tr><td class="num"><a href="#s12">Slide 12</a></td><td class="num">11:00–12:00</td><td><span class="sp-tag sp-b">葉鴻華</span></td><td>伍、全球九大併購對照｜全球九大汽車品牌併購市場法對照：產權與負債決定勝負</td></tr><tr><td class="num"><a href="#s13">Slide 13</a></td><td class="num">12:00–13:00</td><td><span class="sp-tag sp-b">葉鴻華</span></td><td>伍、Saab 反面鏡像｜Saab／NEVS 反例因果鏈與 IAS 36 清算殘值毀滅 97.8%</td></tr><tr><td class="num"><a href="#s14">Slide 14</a></td><td class="num">13:00–14:00</td><td><span class="sp-tag sp-b">葉鴻華</span></td><td>陸、關稅壓測與 ESG｜歐盟 35.3% 關稅最壞壓測與 ESG 碳法規韌性</td></tr><tr><td class="num"><a href="#s15">Slide 15</a></td><td class="num">14:00–15:00</td><td><span class="sp-tag sp-b">葉鴻華</span></td><td>柒、結論與策略建議｜研究結論（A+ ｜ 9.2 / 10）：四大併購守則與三項實務策略建議</td></tr></tbody>
+    </table>
+  </section>
+
+  
+    <article class="slide-card sp-a" id="s01">
+      <div class="card-head">
+        <div>
+          <span class="slide-tag">SLIDE 01</span>
+          <span class="time-tag">00:00–01:00</span>
+          <span class="sp-tag sp-a">講者：林士鈞</span>
+        </div>
+        <span class="char-tag">約 253 字</span>
+      </div>
+      <h2 class="s-title">開場與核心結論｜封面與買方核心裁決</h2>
+      <div class="cue-box"><strong>舞台與翻頁提示：</strong>站穩直接拋出結論「A+ / 9.2 分」，讓教授第一分鐘就知道立場與三大方法論。</div>
+      <p class="script-txt">成老師、各位同學好，我們是第 4 組，由我林士鈞和鴻華共同報告。今天要回答的核心問題很直接：上汽集團收購英國百年品牌 MG，站在買方立場，究竟是不是一筆好交易？我們直接亮出結論：評級 A+、9.2 分。我們以 2023 年底為完整審計基準日、追蹤至 2025 年，採收益法七成搭配市場法三成驗證，並用同為中資收購的 Saab 當負面對照。算出來 MG 單商標現值達 267 到 310 億人民幣，公開價實算報酬 12.2% 到 27%，遠勝資金成本，更領先 Saab 131 倍。先由我負責前八頁模型驗證。</p>
+    </article>
+    <article class="slide-card sp-a" id="s02">
+      <div class="card-head">
+        <div>
+          <span class="slide-tag">SLIDE 02</span>
+          <span class="time-tag">01:00–02:00</span>
+          <span class="sp-tag sp-a">講者：林士鈞</span>
+        </div>
+        <span class="char-tag">約 309 字</span>
+      </div>
+      <h2 class="s-title">執行摘要｜買方五大檢驗支柱與 9.2 / 10 計分依據</h2>
+      <div class="cue-box"><strong>舞台與翻頁提示：</strong>依序掃過五張卡片，特別點出 9.2 分不是憑感覺打分，而是五根支柱各 2 分加總。</div>
+      <p class="script-txt">9.2 分不是憑感覺打分，而是由這五根支柱各占 2 分加總而來。第一看買價，2005 年南汽只花 5,300 萬英鎊就買斷百年商標，買價僅占現值 2.6%，拿滿 2.0 分。第二就算用最嚴格的 2012 年累計投入 4.5 億英鎊算，單商標仍賺 6.6 倍，拿 1.9 分。第三看內部一致，PPA 資產報酬 WARA 7.67% 與資金成本 WACC 7.66% 只差 0.01%，雙法僅差 2.7%，拿 1.9 分。第四做歐盟 35.3% 最壞關稅壓測，仍值 158 億、賺 3.9 倍，拿 1.8 分。第五完勝 Saab 131 倍，但因早期熬損十年與母公司 0.4 倍淨值比折價扣 0.4 分，合計 9.2 分。</p>
+    </article>
+    <article class="slide-card sp-a" id="s03">
+      <div class="card-head">
+        <div>
+          <span class="slide-tag">SLIDE 03</span>
+          <span class="time-tag">02:00–03:00</span>
+          <span class="sp-tag sp-a">講者：林士鈞</span>
+        </div>
+        <span class="char-tag">約 292 字</span>
+      </div>
+      <h2 class="s-title">壹、收購架構與公開對價｜破產清算切離 £14–16 億舊債與歷次公開交易價</h2>
+      <div class="cue-box"><strong>舞台與翻頁提示：</strong>手勢指向中間紅色虛線框「PwC 破產託管防火牆」，強調乾淨資產與三筆公開交易價。</div>
+      <p class="script-txt">這筆交易進場就立於不敗的關鍵，是中間紅色虛線這道破產防火牆。2000 年 BMW 止血分拆羅孚，以 10 英鎊甩賣 MG Rover；到了 2005 年破產交由 PwC 清算時，高達 14 到 16 億英鎊的舊債與廠房土地全被留在舊殼裡。南汽僅花 5,300 萬英鎊——換算當年約 9,700 萬美元，提醒一下兩者是同一筆換算絕不重複加總——就買斷完整百年商標與設備。2007 年底上汽公開斥資 107.38 億人民幣併購全南汽集團，裡面還涵蓋依維柯商用車與零組件；至 2012 年 3 月投入 MG 的累計資本為 4.5 億英鎊、約 40.5 億人民幣，換來後來歐洲百萬輛暢銷招牌。</p>
+    </article>
+    <article class="slide-card sp-a" id="s04">
+      <div class="card-head">
+        <div>
+          <span class="slide-tag">SLIDE 04</span>
+          <span class="time-tag">03:00–04:00</span>
+          <span class="sp-tag sp-a">講者：林士鈞</span>
+        </div>
+        <span class="char-tag">約 275 字</span>
+      </div>
+      <h2 class="s-title">貳、評價準則與辨認｜四大基準日、70/30 雙法配置與無形資產三道辨認關卡</h2>
+      <div class="cue-box"><strong>舞台與翻頁提示：</strong>先講左半基準日與 70/30 權重，再由上往下帶過右邊三層漏斗，點出工程師為什麼進商譽。</div>
+      <p class="script-txt">進入計價前，我們先定清楚準則邊界。左邊切分收購歷史時點與 2023 年底重估基準日，並依 IFRS 13 排除買方專屬綜效，MG 採收益法七成配市場法三成；停產失商標的 Saab 則改採成本法清算。右邊漏斗是依 IFRS 3 與 IAS 38 設計的三道辨認關卡，嚴防資產灌水。第一關可辨認性，MG 商標、星雲專利與 Saab 設備圖紙都過關；第二關企業控制力，英國長橋廠 300 位工程師能自由離職、無法律排他權，只能併入商譽，而 Saab 因失商標在這裡出局；第三關未來經濟效益，NEVS 虧損休眠轉進清算，最後僅 MG 商標與星雲專利單獨計價。</p>
+    </article>
+    <article class="slide-card sp-a" id="s05">
+      <div class="card-head">
+        <div>
+          <span class="slide-tag">SLIDE 05</span>
+          <span class="time-tag">04:00–05:00</span>
+          <span class="sp-tag sp-a">講者：林士鈞</span>
+        </div>
+        <span class="char-tag">約 261 字</span>
+      </div>
+      <h2 class="s-title">貳、財報常規化與實銷｜常規化剝離合資油車雜訊：MG 歐英累計破百萬輛實銷</h2>
+      <div class="cue-box"><strong>舞台與翻頁提示：</strong>指向右上樹狀分拆圖解開 2024 上汽淨利大跌迷思，再帶到左圖銷量曲線與 880 億營收基數。</div>
+      <p class="script-txt">算現金流前，我們先拆解一個常見誤會。上汽集團 2024 年歸母淨利從 141.1 億驟降到 16.7 億、大跌 88%，乍看很嚇人。但看右上方的財報常規化拆解，虧損主因是國內傳統合資油車提列一次性減損，屬於非核心雜訊，評價前必須剝離。回到左邊圖 1 的真實營運：MG 在 2023 年全球銷售 84 萬輛、外銷高達 88%，乘以批發均價 10.48 萬元，確立 880 億元的營收基數。而且 2025 年 MG 在歐洲單年衝破 30 萬輛、英國連兩年穩居前十，成為第一個歐英累計破百萬輛的中國品牌，才是上汽真正的獲利支柱。</p>
+    </article>
+    <article class="slide-card sp-a" id="s06">
+      <div class="card-head">
+        <div>
+          <span class="slide-tag">SLIDE 06</span>
+          <span class="time-tag">05:00–06:00</span>
+          <span class="sp-tag sp-a">講者：林士鈞</span>
+        </div>
+        <span class="char-tag">約 315 字</span>
+      </div>
+      <h2 class="s-title">貳、折現率五步推導｜七強去槓桿與修正 Tesla 偏誤：建立 7.66% WACC 與 8.66% 商標折現門檻</h2>
+      <div class="cue-box"><strong>舞台與翻頁提示：</strong>沿上方五格由左到右講完數字，再指左下三條長條解釋為什麼不直接照抄 Damodaran。</div>
+      <p class="script-txt">這頁是折現率的五步推導。看左下圖，我們沒有盲抄 Damodaran 美系汽車無槓桿 Beta 1.27，因為它被科技股屬性的 Tesla 嚴重拉偏；中歐七強主流車廠去槓桿平均 Beta 僅 0.5332，因此我們採七成中歐配三成美系，修正出混合 Beta 0.7542。往上看五步流程：第二步按目標負債比 30% 與 25% 稅率還原槓桿 Beta 到 0.9966；第三步採人民幣一致口徑，中債十年期 2.56% 加中國 ERP 5.60% 與歐洲關稅政策風險 1.50%，得權益成本 Ke 9.64%；第四步配稅後債息 3.00% 算出企業 WACC 7.66%；最後依 IVS 210 加 1% 商標貼水，定錨 8.66%。</p>
+    </article>
+    <article class="slide-card sp-a" id="s07">
+      <div class="card-head">
+        <div>
+          <span class="slide-tag">SLIDE 07</span>
+          <span class="time-tag">06:00–07:00</span>
+          <span class="sp-tag sp-a">講者：林士鈞</span>
+        </div>
+        <span class="char-tag">約 316 字</span>
+      </div>
+      <h2 class="s-title">參、收益法 RfR 與 TAB｜收益法 RfR 與 15 年 TAB 稅盾拆解：267.22 億至 309.67 億</h2>
+      <div class="cue-box"><strong>舞台與翻頁提示：</strong>先指左下堆疊條講清楚「不含 TAB 267.22 億」與「含 TAB 309.67 億」的差異，再帶過右邊熱圖底線。</div>
+      <p class="script-txt">接著用 880 億營收基數、Markables 2.305% 淨權利金率與 8.66% 折現率，進行期中折現。看左下堆疊條：前五年明確期現值 70.28 億，加上永續成長率 2% 的終值現值 196.94 億，合計 267.22 億人民幣，約 37.7 億美元或 29.7 億英鎊，這是不含稅盾、對應 2007 股權收購的保守底線。若採 2005 資產收購口徑，加上 IRC 197 條 15 年攤銷稅盾因子 1.1589 倍，可再增 42.45 億至 309.67 億，相當於累計投資的 6.6 到 7.65 倍。右邊 5×5 熱圖也確認，就算折現率升至 10.5%、權利金降到 1.6%，商標仍值 142.3 億，安全邊際極厚。</p>
+    </article>
+    <article class="slide-card sp-a" id="s08">
+      <div class="card-head">
+        <div>
+          <span class="slide-tag">SLIDE 08</span>
+          <span class="time-tag">07:00–08:00</span>
+          <span class="sp-tag sp-a">講者：林士鈞</span>
+        </div>
+        <span class="char-tag">約 311 字</span>
+      </div>
+      <h2 class="s-title">參、PPA 與雙法驗證（交棒）｜IFRS 3 PPA 五層風險階梯與 70/30 雙法收斂驗證</h2>
+      <div class="cue-box"><strong>舞台與翻頁提示：</strong>指左邊五根遞增柱子確認風險排序，點出 WARA 7.67% ≒ WACC 7.66% 後，自然交棒給葉鴻華。</div>
+      <p class="script-txt">為驗證 267 億沒有高估，我們在這一頁做兩層交叉檢查。左邊是 IFRS 3 收購價格分攤 PPA 五層階梯：將 MG 整體企業價值 680 億拆成流動資金 4.0%、廠房設備 5.5%、MG 商標 8.66%、星雲技術專利 9.20% 與商譽 10.16%，完全符合風險遞增排序。加權資產報酬 WARA 為 7.67%，與 WACC 7.66% 只差 0.01%，商譽僅占 12.9%，並計提 90.55 億遞延所得稅負債備忘。同時市場法七強可比公司算出 661.76 億，與收益法 680 億只差 2.7%，按 70/30 收斂在 674.53 億。接下來交棒給鴻華，說明公開價實算三率、自建反事實評價與國際案例對照。</p>
+    </article>
+    <article class="slide-card sp-b" id="s09">
+      <div class="card-head">
+        <div>
+          <span class="slide-tag">SLIDE 09</span>
+          <span class="time-tag">08:00–09:00</span>
+          <span class="sp-tag sp-b">講者：葉鴻華</span>
+        </div>
+        <span class="char-tag">約 370 字</span>
+      </div>
+      <h2 class="s-title">參、三率勾稽與外部對標｜公開收購價實算三率（IRR・WACC・WARA）與外部對標</h2>
+      <div class="cue-box"><strong>舞台與翻頁提示：</strong>承接林士鈞，用左表一行行對照 IRR、WACC、WARA 的財務意義，特別強調 2007 併全南汽 107.38 億算出來仍有 12.16%。</div>
+      <p class="script-txt">謝謝士鈞。接下來由我從公開買價的真實報酬切入，釐清 IRR、WACC 與 WARA 三率關係。看左表第一列：在 2023 年底 680 億公允價基準上，隱含 IRR 是 7.66%，正好等於資金成本 WACC 7.66%，也緊貼資產端 WARA 7.67%，確認模型內外閉合。再代回歷次公開交易價看買方實賺多少：2005 年 5,300 萬英鎊標購，年化 IRR 高達 24.4% 到 30.8%；就算拿最嚴苛的 2007 年公開公告價——20.95 億現金加 3.2 億股乘以 27.01 元，總計 107.38 億——把併購全南汽的錢全算在 MG 頭上，整體 IRR 仍有 12.16%，高出資金成本 4.5 個百分點；若用 2012 年累計投入 40.5 億算，IRR 更達 17.4% 到 27%，完勝 Saab 的負 53.7%。</p>
+    </article>
+    <article class="slide-card sp-b" id="s10">
+      <div class="card-head">
+        <div>
+          <span class="slide-tag">SLIDE 10</span>
+          <span class="time-tag">09:00–10:00</span>
+          <span class="sp-tag sp-b">講者：葉鴻華</span>
+        </div>
+        <span class="char-tag">約 261 字</span>
+      </div>
+      <h2 class="s-title">肆、品牌與價值鏈重組｜百年 MG 完勝自創 Roewe：留英設計搭配中國三電製造</h2>
+      <div class="cue-box"><strong>舞台與翻頁提示：</strong>順著上方左中右三個框講分工邏輯，特別強調「同集團 Roewe 對照」是無法作假的天然實驗。</div>
+      <p class="script-txt">高報酬背後靠的是這張跨國價值鏈分工圖。上汽並沒有硬撐英國高成本製造，2016 年果斷關閉長橋組裝線、只影響 25 名員工，徹底避開歐洲高人工與工會摩擦；但留下最值錢的兩項無形資產：1924 年百年英倫招牌與倫敦設計中心，再把整車製造移回中國，嫁接星雲純電架構與三電供應鏈放大毛利。右邊則是同集團最直接的天然實驗：上汽當年沒買到 Rover 商標而自創榮威 Roewe，兩個品牌共用相同圖紙與研發，結果 MG 在歐英破百萬輛、連 11 年出口第一，自創的 Roewe 卻困在中國本土低價競爭，證明百年商標的出海門票無可取代。</p>
+    </article>
+    <article class="slide-card sp-b" id="s11">
+      <div class="card-head">
+        <div>
+          <span class="slide-tag">SLIDE 11</span>
+          <span class="time-tag">10:00–11:00</span>
+          <span class="sp-tag sp-b">講者：葉鴻華</span>
+        </div>
+        <span class="char-tag">約 358 字</span>
+      </div>
+      <h2 class="s-title">肆、市場法反事實評價｜不買 MG 改為自創自研將多燒 172.9 億，研發端明顯少花錢</h2>
+      <div class="cue-box"><strong>舞台與翻頁提示：</strong>這頁直接回答「不買 MG 自創品牌／自研要多花多少錢、研發是省錢還是花錢」，語速穩、數字咬清楚。</div>
+      <p class="script-txt">進一步追問：如果當年不買 MG 也不買設計，改為從零自創品牌、自研平台，會多花多少錢？就研發費而言是省錢還是多花錢？我們用市場法對標 2023 年五家上市車廠財報。左表顯示，上汽、比亞迪、吉利平均研發率 5.62%、銷管率 6.84%；但白手自創的蔚來和小鵬，研發率衝到 20.68%、銷管率 22.27%，雙雙多燒 15 個百分點。換算到右表五項假設：自創國際品牌多花 120.24 億、歐洲通路認證多花 20 億；至於研發費用，收購明顯「少花錢」——全新平台開發約 88.5 億扣除買圖紙的 15.36 億，直接省下 73.14 億。總自建成本 213.38 億是收購的 5.27 倍，再加晚 5 年折現損失與 30% 失敗風險，自建虧 89.89 億、收購正 226.72 億，買比做淨勝 316.61 億元。</p>
+    </article>
+    <article class="slide-card sp-b" id="s12">
+      <div class="card-head">
+        <div>
+          <span class="slide-tag">SLIDE 12</span>
+          <span class="time-tag">11:00–12:00</span>
+          <span class="sp-tag sp-b">講者：葉鴻華</span>
+        </div>
+        <span class="char-tag">約 267 字</span>
+      </div>
+      <h2 class="s-title">伍、全球九大併購對照｜全球九大汽車品牌併購市場法對照：產權與負債決定勝負</h2>
+      <div class="cue-box"><strong>舞台與翻頁提示：</strong>先點出上方兩個歷史原型（BMW Rolls-Royce 與 Fiat Alfa），再掃過右邊圖 5 證明 MG 位居第一梯隊。</div>
+      <p class="script-txt">放大到全球九大汽車併購案，市場法印證了一條共同規律：商標產權完不完整、舊債切得乾不乾淨，決定買方勝負。看上方兩個經典原型：1998 年福斯花 4.3 億英鎊買勞斯萊斯工廠卻沒拿到商標，結果 BMW 只花 4,000 萬英鎊搶下商標就贏走整個市場，證明沒商標的工廠只是空殼；1986 年飛雅特含國企巨債買下愛快羅密歐，代價高達 57 億美元拖累十幾年，反襯南汽破產零舊債買 MG 有多精明。對應右邊圖 5 量化座標，MG 與吉利買 Volvo、塔塔買 JLR 穩居第一梯隊；踩到工會的雙龍與失商標的恆大 NEVS，則雙雙跌入價值毀滅區。</p>
+    </article>
+    <article class="slide-card sp-b" id="s13">
+      <div class="card-head">
+        <div>
+          <span class="slide-tag">SLIDE 13</span>
+          <span class="time-tag">12:00–13:00</span>
+          <span class="sp-tag sp-b">講者：葉鴻華</span>
+        </div>
+        <span class="char-tag">約 284 字</span>
+      </div>
+      <h2 class="s-title">伍、Saab 反面鏡像｜Saab／NEVS 反例因果鏈與 IAS 36 清算殘值毀滅 97.8%</h2>
+      <div class="cue-box"><strong>舞台與翻頁提示：</strong>沿上方四格紅色箭頭講完失敗鏈，最後指向右下方 DRC 三階瀑布掉到 $28.8M。</div>
+      <p class="script-txt">接著看最慘烈的反面鏡像 Saab／NEVS。沿上方四步因果鏈看：第一、2012 年瑞典 Saab AB 永久撤銷商標授權，NEVS 只剩空廠房與老舊圖紙；第二、2019 年恆大卻在年營收僅 410 萬美元下，以 447 倍市銷率泡沫高價砸進 13.1 億美元；第三、停產休眠後依 IAS 36 不得計入未承諾重組，使用價值小於零，被迫轉入成本法清算。看右下 DRC 瀑布：12 億美元重置成本先扣物理折舊四成、再扣舊油改電落後兩代六成，最後因失去商標與賣廠，經濟貶值再砍九成，殘值僅剩 2,880 萬美元、蒸發 97.8%，正好反證 MG 守住商標領先它 131 倍。</p>
+    </article>
+    <article class="slide-card sp-b" id="s14">
+      <div class="card-head">
+        <div>
+          <span class="slide-tag">SLIDE 14</span>
+          <span class="time-tag">13:00–14:00</span>
+          <span class="sp-tag sp-b">講者：葉鴻華</span>
+        </div>
+        <span class="char-tag">約 273 字</span>
+      </div>
+      <h2 class="s-title">陸、關稅壓測與 ESG｜歐盟 35.3% 關稅最壞壓測與 ESG 碳法規韌性</h2>
+      <div class="cue-box"><strong>舞台與翻頁提示：</strong>指著最上面五根長條對比最底下的 40.5 億成本紅線，講出「最壞壓測還是賺 3.9 倍」的強勢收尾。</div>
+      <p class="script-txt">最後面對歐盟 35.3% 反補貼關稅，這筆交易還撐得住嗎？我們在上方直接做極端壓測：假設營收大跌近一成五降到 750 億、淨權利金率砍到 1.80%、折現率加碼到 9.51%。對照這五根長條，就算承受最壞關稅衝擊，MG 商標仍值 158.13 億，依然高出最底下 40.5 億累計成本線 3.9 倍。實務上上汽也已迅速轉推 MG3、ZS 與 HS 油電混合車，同時避開純電高關稅並符合歐盟碳排規範，2025 年歐洲逆勢賣破 30 萬輛。我們也嚴格區分評價不確定性與營運風險不重複扣減，並誠實指出母公司 A 股 0.4 倍淨值比的集團折價仍待釋放。</p>
+    </article>
+    <article class="slide-card sp-b" id="s15">
+      <div class="card-head">
+        <div>
+          <span class="slide-tag">SLIDE 15</span>
+          <span class="time-tag">14:00–15:00</span>
+          <span class="sp-tag sp-b">講者：葉鴻華</span>
+        </div>
+        <span class="char-tag">約 281 字</span>
+      </div>
+      <h2 class="s-title">柒、結論與策略建議｜研究結論（A+ ｜ 9.2 / 10）：四大併購守則與三項實務策略建議</h2>
+      <div class="cue-box"><strong>舞台與翻頁提示：</strong>放慢語速沉穩總結四大守則與三項建議，最後微笑鞠躬開放 Q&A。</div>
+      <p class="script-txt">最後一分鐘，總結四大跨國併購守則與三項實務建議。四大守則是：第一、商標永久產權優先於工廠；第二、善用破產程序切離舊債、拒絕高價追捧；第三、留英設計配中國三電製造，既完勝自創又能讓研發省下 73 億；第四、以雙法與三率一致交叉檢核。具體建議有三項：第一、建議上汽單獨揭露 MG 海外分部損益，消除 0.4 倍淨值比集團折價；第二、短期以油電守住歐洲 30 萬輛規模，中長期推進低碳電池與歐陸組裝化解關稅；第三、未來出海併購把永久商標與債務防火牆列為否決門檻。總結而言，上汽收購 MG 是一筆正淨現值好交易，評級 A+、9.2 分。以上報告，敬請老師與各位同學指教！</p>
+    </article>
+
+  <section class="qa-box" id="qa-defense">
+    <h2>教授高機率提問 Q&amp;A 五道防線</h2>
+    
+      <div class="qa-item">
+        <div class="qa-q">Q1. 上汽年報沒有單獨拆出 MG 損益表，880 億批發營收會不會太主觀？</div>
+        <p class="qa-a"><strong>建議應答：</strong>這屬於輸入值不完備造成的「評價不確定性」，不是模型偏誤。880 億是由公開年銷 84 萬輛（外銷 88%）乘以批發均價 10.48 萬元推算；我們也已在 5×5 敏感性矩陣與歐盟關稅壓測（營收砍至 750 億仍值 158.13 億、3.9 倍成本）完整揭露區間，確保結論不因單一點估計動搖。</p>
+      </div>
+      <div class="qa-item">
+        <div class="qa-q">Q2. 收益法裡永續終值占比達 73.7%，會不會過度依賴永續成長率假設？</div>
+        <p class="qa-a"><strong>建議應答：</strong>不會。第一，g = 2.0% 僅錨定歐英長期通膨中位數，未灌入超額成長；第二，MG 擁有永久商標、低成本展延、成功跨過純電與油電世代切換，通過永續六項檢核；第三，市場法 GPCM 七強倍數算出 661.76 億，與收益法 680 億僅差 2.7%，提供獨立外部背書。</p>
+      </div>
+      <div class="qa-item">
+        <div class="qa-q">Q3. IRR、WACC、WARA 三個比率到底該怎麼區分與一起判讀？</div>
+        <p class="qa-a"><strong>建議應答：</strong>WACC（7.66%）是資金端的最低報酬門檻；WARA（7.67%）是 PPA 資產端的加權報酬，用來檢查各資產配價與折現率是否自洽（兩者只差 0.01%）；IRR 則是實賺報酬。在 2023 公允價 680 億上 IRR = WACC = 7.66%，但代回公開買價（2007 全南汽 107.38 億或 2012 累計 40.5 億）IRR 達 12.2%–27.0% 遠高於 WACC，證明買方實賺正超額報酬。</p>
+      </div>
+      <div class="qa-item">
+        <div class="qa-q">Q4. 為什麼你們說不買 MG 改為自研，研發費用會「多花錢」（即收購反而少花錢）？</div>
+        <p class="qa-a"><strong>建議應答：</strong>我們採市場法對標 2023 五家上市車廠財報：白手起家的蔚來（24.15%）與小鵬（17.21%）研發率平均 20.68%，比成熟車廠均值 5.62% 高出 15.05%。搭配 McKinsey 新平台開發成本 $1–1.5B（88.5 億）扣除上汽收購圖紙與設備付出的 15.36 億，收購在研發端直接省下 73.14 億，並縮短 5 年上市時間。</p>
+      </div>
+      <div class="qa-item">
+        <div class="qa-q">Q5. 既然 MG 這麼值錢，為什麼上汽集團 A 股本淨比（P/B）只有 0.4 倍？</div>
+        <p class="qa-a"><strong>建議應答：</strong>這正是我們在報告中特別指出的「集團綜合折價」現象。上汽國內傳統合資油車（上汽大眾、上汽通用）近年計提大額減損，拖累母體合併獲利與估值；但 MG 海外業務持續創高。這也正是我們提出第一項策略建議「單獨揭露 MG 海外分部損益」的核心原因，讓資本市場獨立重估無形資產價值。</p>
+      </div>
+  </section>
+</main>
+</body>
+</html>
