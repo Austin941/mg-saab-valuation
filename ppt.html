@@ -75,14 +75,14 @@
   /* Each slide is a full-screen crisp editorial stage */
   .slide {
     position: absolute;
-    inset: 14px 20px 64px;
-    max-width: 1380px;
+    inset: 12px 18px 66px;
+    max-width: 1480px;
     margin: 0 auto;
     background: var(--canvas);
     border: 1px solid var(--border);
     border-radius: 12px;
     box-shadow: 0 22px 60px rgba(0, 0, 0, 0.38);
-    padding: 24px 36px 22px;
+    padding: 22px 34px 18px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -133,17 +133,17 @@
   }
 
   .slide-kicker {
-    font-size: 11.5px;
+    font-size: 13.5px;
     font-weight: 700;
     letter-spacing: 0.08em;
     color: var(--gold);
     text-transform: uppercase;
-    margin-bottom: 2px;
+    margin-bottom: 3px;
   }
 
   .slide-title {
     font-family: var(--font-serif);
-    font-size: clamp(20px, 2.15vw, 27px);
+    font-size: clamp(23px, 2.4vw, 31px);
     font-weight: 700;
     color: var(--espresso);
     margin: 0;
@@ -152,9 +152,9 @@
 
   .speaker-pill {
     flex-shrink: 0;
-    font-size: 12px;
+    font-size: 13.5px;
     font-weight: 700;
-    padding: 4px 11px;
+    padding: 5px 13px;
     border-radius: 999px;
     background: var(--parchment);
     color: var(--espresso);
@@ -184,7 +184,7 @@
     border-top: 1px solid var(--border);
     padding-top: 7px;
     margin-top: 10px;
-    font-size: 11.5px;
+    font-size: 13px;
     color: var(--taupe);
     flex-shrink: 0;
   }
@@ -212,16 +212,16 @@
   .card.left-crimson { border-left: 4.5px solid var(--crimson); background: var(--rose-tint); }
 
   .card-title {
-    font-size: 14.5px;
+    font-size: 17px;
     font-weight: 700;
     color: var(--espresso);
-    margin: 0 0 6px;
+    margin: 0 0 7px;
   }
   .card.top-crimson .card-title, .card.left-crimson .card-title { color: var(--crimson); }
   .card.top-gold .card-title, .card.left-gold .card-title { color: var(--gold); }
 
-  p { margin: 0 0 7px; font-size: 13.8px; line-height: 1.56; color: var(--ink); }
-  .small { font-size: 12.5px; line-height: 1.48; }
+  p { margin: 0 0 8px; font-size: 16px; line-height: 1.56; color: var(--ink); }
+  .small { font-size: 14.4px; line-height: 1.5; }
   .strong { color: var(--espresso); font-weight: 700; }
   .gold-txt { color: var(--gold); font-weight: 700; }
   .crimson { color: var(--crimson); font-weight: 700; }
@@ -231,9 +231,9 @@
   ul.clean { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
   ul.clean li {
     position: relative;
-    padding-left: 15px;
-    font-size: 13.4px;
-    line-height: 1.5;
+    padding-left: 16px;
+    font-size: 15.2px;
+    line-height: 1.52;
   }
   ul.clean li::before {
     content: "";
@@ -251,23 +251,23 @@
     background: var(--espresso);
     color: #FFFFFF;
     text-align: center;
-    padding: 8px 14px;
+    padding: 9px 14px;
     border-radius: 5px;
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 700;
     letter-spacing: 0.05em;
   }
 
   .cover-split {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 250px;
+    grid-template-columns: minmax(0, 1fr) 256px;
     gap: 24px;
     align-items: center;
   }
 
   .cover-main-title {
     font-family: var(--font-serif);
-    font-size: clamp(28px, 3.2vw, 40px);
+    font-size: clamp(34px, 3.5vw, 45px);
     font-weight: 700;
     color: var(--espresso);
     line-height: 1.2;
@@ -308,15 +308,15 @@
     text-align: center;
   }
   .kpi-tile.gold { border-top-color: var(--gold); background: var(--gold-tint); }
-  .kpi-val { font-family: var(--font-mono); font-size: 19px; font-weight: 700; color: var(--espresso); font-variant-numeric: tabular-nums; }
+  .kpi-val { font-family: var(--font-mono); font-size: 22px; font-weight: 700; color: var(--espresso); font-variant-numeric: tabular-nums; }
   .kpi-tile.gold .kpi-val { color: var(--gold); }
-  .kpi-lbl { font-size: 11.8px; color: var(--taupe); margin-top: 2px; }
+  .kpi-lbl { font-size: 13.5px; color: var(--taupe); margin-top: 3px; }
 
   /* Tables inside slides */
   table.ppt-tbl {
     width: 100%;
     border-collapse: collapse;
-    font-size: 12.4px;
+    font-size: 14.2px;
     background: var(--ivory);
     border-bottom: 2px solid var(--espresso);
   }
@@ -348,9 +348,9 @@
     background: var(--ivory);
     color: var(--taupe);
     font-family: var(--font-sans);
-    font-size: 12px;
+    font-size: 13.5px;
     font-weight: 700;
-    padding: 5px 10px;
+    padding: 5.5px 11px;
     border-radius: 5px;
     cursor: pointer;
     transition: all 0.15s ease;
@@ -374,8 +374,8 @@
   }
   .tl-node:hover { transform: translateY(-2px); }
   .tl-node.active { background: var(--gold-tint); border-color: var(--gold); border-top-color: var(--gold); }
-  .tl-yr { font-family: var(--font-mono); font-size: 13px; font-weight: 700; color: var(--espresso); }
-  .tl-sub { font-size: 11px; color: var(--taupe); margin-top: 2px; }
+  .tl-yr { font-family: var(--font-mono); font-size: 15px; font-weight: 700; color: var(--espresso); }
+  .tl-sub { font-size: 12.5px; color: var(--taupe); margin-top: 2px; }
 
   /* WACC Flow (S06) */
   .wacc-chain {
@@ -401,19 +401,19 @@
     padding: 11px 10px;
   }
   .w-node.hi { background: var(--gold-tint); border-color: var(--gold); border-top-color: var(--gold); }
-  .w-step { font-size: 11px; font-weight: 700; color: var(--taupe); }
-  .w-val { font-family: var(--font-mono); font-size: 20px; font-weight: 700; color: var(--espresso); margin: 3px 0; font-variant-numeric: tabular-nums; }
-  .w-desc { font-size: 11.2px; color: var(--taupe); line-height: 1.35; }
+  .w-step { font-size: 12.8px; font-weight: 700; color: var(--taupe); }
+  .w-val { font-family: var(--font-mono); font-size: 23px; font-weight: 700; color: var(--espresso); margin: 3px 0; font-variant-numeric: tabular-nums; }
+  .w-desc { font-size: 12.8px; color: var(--taupe); line-height: 1.38; }
 
   /* Sensitivity heatmap in S07 */
-  .sens-tbl { width: 100%; border-collapse: collapse; font-family: var(--font-mono); font-size: 12px; }
+  .sens-tbl { width: 100%; border-collapse: collapse; font-family: var(--font-mono); font-size: 13.8px; }
   .sens-tbl th { background: var(--walnut); color: #FFFFFF; padding: 5px 6px; border: 1px solid var(--border); text-align: center; }
   .sens-tbl td { padding: 5.5px 7px; border: 1px solid var(--border); text-align: right; cursor: pointer; font-variant-numeric: tabular-nums; }
   .sens-tbl td.sel { outline: 2.5px solid var(--espresso); outline-offset: -2px; font-weight: 700; }
 
   /* DRC Bars (S11) */
   .drc-bars { display: flex; flex-direction: column; gap: 7px; }
-  .drc-row { display: grid; grid-template-columns: 165px 1fr 100px; gap: 8px; align-items: center; font-size: 12.2px; }
+  .drc-row { display: grid; grid-template-columns: 185px 1fr 112px; gap: 8px; align-items: center; font-size: 13.8px; }
   .drc-track { background: var(--ivory); border: 1px solid var(--border); height: 16px; border-radius: 4px; overflow: hidden; }
   .drc-fill {
     height: 100%;
@@ -448,7 +448,7 @@
     cursor: zoom-in;
     border-radius: 4px;
   }
-  .chart-cap { font-size: 12.2px; font-weight: 700; color: var(--espresso); }
+  .chart-cap { font-size: 13.8px; font-weight: 700; color: var(--espresso); }
 
   @keyframes flashGold {
     0% { background-color: rgba(166, 94, 20, 0.28); }
@@ -485,7 +485,7 @@
     z-index: 1100;
     box-shadow: 0 10px 28px rgba(0,0,0,0.35);
     color: #FFFFFF;
-    font-size: 12.5px;
+    font-size: 13.5px;
   }
 
   .c-btn {
@@ -494,9 +494,9 @@
     color: #FFFDF9;
     border: 1px solid rgba(255, 253, 249, 0.22);
     border-radius: 999px;
-    padding: 4px 11px;
+    padding: 5px 12px;
     font-family: var(--font-sans);
-    font-size: 12px;
+    font-size: 13.2px;
     font-weight: 700;
     cursor: pointer;
     transition: background-color 0.15s ease, border-color 0.15s ease;
