@@ -1453,52 +1453,33 @@
       <header id="cover">
         <div class="masthead-banner">國立臺北商業大學 財務金融系 ｜ 無形資產評價報告（第 4 組）</div>
 
-        <div class="cover-hero">
+        <div class="cover-hero" style="grid-template-columns:1fr; gap:14px;">
           <div>
-            <div class="cover-eyebrow">Cross-Border M&amp;A &amp; Intangible Valuation Monograph</div>
+            <div class="cover-eyebrow">Cross-Border M&amp;A &amp; Intangible Asset Valuation</div>
             <h1 class="cover-title">MG 被中國收購後之價值轉變</h1>
             <div class="cover-rule"></div>
             <p class="cover-sub">
-              —— 從 £5,300 萬破產殘值到 RMB 267～310 億：品牌價值重塑與無形資產評價 ——<br>
-              （收益法 RfR＋15 年 TAB × 市場法全球 9 案與 Build vs. Buy × Saab 反面參照）
+              從 2005 年破產收購到歐英累計銷售破百萬輛：<br>
+              百年品牌無形資產價值重塑、跨國併購對照與財務評價分析
             </p>
             <p class="cover-en">
-              Value Transformation of MG Post-Chinese Acquisition: Intangible Asset Valuation, Three-Rate Reconciliation (IRR/WACC/WARA), Counterfactual Build-vs.-Buy Analysis, and Saab Counter-Case Benchmark
+              Value Transformation of MG Post-Chinese Acquisition: Intangible Asset Valuation, Cross-Border M&amp;A Comparison, and Counterfactual Analysis
             </p>
-          </div>
-
-          <div class="verdict-seal">
-            <div class="seal-kicker">MG 價值轉變總評</div>
-            <div class="seal-ring-wrap">
-              <svg viewBox="0 0 100 100" aria-hidden="true">
-                <circle cx="50" cy="50" r="42" fill="none" stroke="#DDD4C8" stroke-width="7"></circle>
-                <circle id="seal-arc" class="seal-ring-progress" cx="50" cy="50" r="42" fill="none" stroke="#A65E14" stroke-width="7" stroke-linecap="round" stroke-dasharray="263.89" stroke-dashoffset="263.89"></circle>
-              </svg>
-              <div class="seal-center">
-                <div class="seal-grade">A+</div>
-                <div class="seal-score"><span id="seal-score-num">0.0</span> / 10</div>
-              </div>
-            </div>
-            <div class="seal-caption">五大轉變檢驗全數 PASS<br>倍數級正 NPV 價值翻轉</div>
           </div>
         </div>
 
-        <div class="kpi-grid stagger-group" id="cover-kpis">
+        <div class="kpi-grid stagger-group" id="cover-kpis" style="grid-template-columns:repeat(3, 1fr);">
           <div class="kpi-card stagger-item">
-            <div class="kpi-top">RMB <span class="countup" data-end="267.22" data-dec="2">267.22</span>～309.7 億</div>
-            <div class="kpi-bot">MG 商標現值（不含／含 TAB*）</div>
-          </div>
-          <div class="kpi-card stagger-item">
-            <div class="kpi-top">6.6x ～ <span class="countup" data-end="38.9" data-dec="1">38.9</span>x</div>
-            <div class="kpi-bot">對比 2012 累計／2005 標價</div>
+            <div class="kpi-top">£5,300 萬英鎊</div>
+            <div class="kpi-bot">2005 破產收購起點（免承接舊債）</div>
           </div>
           <div class="kpi-card gold stagger-item">
-            <div class="kpi-top">WARA 誤差 <span class="countup" data-end="0.01" data-dec="2">0.01</span>%</div>
-            <div class="kpi-bot">PPA 風險排序高度一致</div>
+            <div class="kpi-top">累計破 100 萬輛</div>
+            <div class="kpi-bot">2025 歐英實銷里程碑（英國前十名）</div>
           </div>
           <div class="kpi-card gold stagger-item">
-            <div class="kpi-top"><span class="countup" data-end="9" data-dec="0">9</span> 大市場法案例</div>
-            <div class="kpi-bot">含 BMW/RR・Fiat/Alfa・Saab 參照</div>
+            <div class="kpi-top">RMB 267～310 億</div>
+            <div class="kpi-bot">2023 品牌估算價值（累計投入 6.6 倍以上）</div>
           </div>
         </div>
 
@@ -2513,22 +2494,25 @@ function triggerFlash(el) {
   el.classList.add("flash-update");
 }
 
-// Cover SVG Seal Arc & KPI Count-Up on Load
+// Cover KPI Reveal on Load (Guard optional cover seal)
 window.addEventListener("DOMContentLoaded", () => {
   const arc = document.getElementById("seal-arc");
   const scoreEl = document.getElementById("seal-score-num");
-  const circ = 263.89;
-  const targetOffset = circ * (1 - 0.92);
-  requestAnimationFrame(() => {
-    arc.style.strokeDashoffset = prefersReduced ? targetOffset : targetOffset.toFixed(2);
-    tweenNumber(scoreEl, 0, 9.2, 950, v => v.toFixed(1));
-  });
+  if (arc && scoreEl) {
+    const circ = 263.89;
+    const targetOffset = circ * (1 - 0.92);
+    requestAnimationFrame(() => {
+      arc.style.strokeDashoffset = prefersReduced ? targetOffset : targetOffset.toFixed(2);
+      tweenNumber(scoreEl, 0, 9.2, 950, v => v.toFixed(1));
+    });
+  }
   document.querySelectorAll(".countup").forEach(el => {
     const end = parseFloat(el.dataset.end);
     const dec = parseInt(el.dataset.dec || "0", 10);
     tweenNumber(el, 0, end, 950, v => v.toFixed(dec));
   });
-  document.getElementById("cover-kpis").classList.add("is-visible");
+  const kpis = document.getElementById("cover-kpis");
+  if (kpis) kpis.classList.add("is-visible");
 });
 
 // 5. Lightbox modal
