@@ -1410,8 +1410,7 @@
 <div class="mobile-bar no-print">
   <span>第 4 組｜MG 被中國收購後之價值轉變</span>
   <div>
-    <a href="./ppt.html" style="background:var(--walnut);color:#FFFFFF;padding:5px 9px;border-radius:4px;font-weight:700;text-decoration:none;margin-right:5px;">簡報</a><a href="./script.html" style="background:var(--gold);color:#FFFFFF;padding:5px 9px;border-radius:4px;font-weight:700;text-decoration:none;margin-right:5px;">講稿</a><a href="#downloads-box" style="background:var(--espresso);color:#FFFFFF;padding:5px 9px;border-radius:4px;font-weight:700;text-decoration:none;margin-right:5px;">下載</a><button type="button" onclick="toggleRail()">導覽目錄</button>
-    <button type="button" onclick="window.print()">列印 PDF</button>
+    <a href="./ppt.html" style="background:var(--walnut);color:#FFFFFF;padding:5px 9px;border-radius:4px;font-weight:700;text-decoration:none;margin-right:5px;">簡報</a><a href="./script.html" style="background:var(--gold);color:#FFFFFF;padding:5px 9px;border-radius:4px;font-weight:700;text-decoration:none;margin-right:5px;">講稿</a><a href="./downloads/MG_Valuation_All_Files.zip" download="MG_被中國收購後之價值轉變_全套5檔打包.zip" onclick="forceDownload(event, this)" style="background:var(--espresso);color:#FFFFFF;padding:5px 9px;border-radius:4px;font-weight:700;text-decoration:none;margin-right:5px;">下載全套</a><button type="button" onclick="toggleRail()">導覽目錄</button>
   </div>
 </div>
 
@@ -1442,8 +1441,9 @@
     <div class="rail-actions">
       <a class="btn btn-primary" href="./ppt.html" style="text-decoration:none; background:var(--gold); border-color:var(--gold);">開啟 16 頁無按鍵簡報 PPT →</a>
       <a class="btn btn-primary" href="./script.html" style="text-decoration:none; background:var(--walnut); border-color:var(--walnut);">開啟 15 分鐘雙講者講稿 →</a>
-      <a class="btn" href="#downloads-box" style="text-decoration:none;">下載 Word / PDF / Excel / 簡報 ↓</a>
-      <button type="button" class="btn btn-primary" onclick="window.print()">列印／匯出潔淨 PDF</button>
+      <a class="btn btn-primary" href="./downloads/MG_Valuation_All_Files.zip" download="MG_被中國收購後之價值轉變_全套5檔打包.zip" onclick="forceDownload(event, this)" style="text-decoration:none; background:var(--espresso); border-color:var(--espresso);"><span class="dl-lbl">↓ 一鍵下載全套檔案 (.zip)</span><span class="dl-meta" style="display:block;font-size:11px;font-weight:400;opacity:.85;">Word+PDF+Excel+簡報+講稿</span></a>
+      <a class="btn" href="./downloads/MG_Valuation_Report.pdf" download="MG_被中國收購後之價值轉變_完整研究報告定稿.pdf" onclick="forceDownload(event, this)" style="text-decoration:none;"><span class="dl-lbl">↓ 直接下載 25 頁定稿 PDF</span><span class="dl-meta" style="margin-left:6px;font-size:11.5px;color:var(--taupe);">1.84 MB</span></a>
+      <a class="btn" href="#downloads-box" style="text-decoration:none;">查看全部 6 項下載清單 ↓</a>
       <a class="btn" href="#sec-3" style="text-decoration:none;">跳至 RfR 估值與三率驗證</a>
     </div>
   </aside>
@@ -1496,14 +1496,16 @@
         </table>
       
         <div id="downloads-box" class="callout gold no-print" style="margin-top:16px;">
-          <div class="callout-title" style="margin-bottom:10px;">最新定稿全套檔案一鍵下載（Word・PDF・Excel・離線簡報 HTML・講稿）</div>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:9px;">
-            <a href="./downloads/MG_%E8%A2%AB%E4%B8%AD%E5%9C%8B%E6%94%B6%E8%B3%BC%E5%BE%8C%E4%B9%8B%E5%83%B9%E5%80%BC%E8%BD%89%E8%AE%8A_%E5%AE%8C%E6%95%B4%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E5%AE%9A%E7%A8%BF.docx" download="MG_被中國收購後之價值轉變_完整研究報告定稿.docx" style="display:flex;justify-content:space-between;align-items:center;padding:9px 13px;background:var(--ivory);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:6px;text-decoration:none;color:var(--espresso);font-weight:700;font-size:14.5px;"><span>↓ Word 完整報告 (.docx)</span><span style="font-family:var(--font-mono);font-size:12.5px;color:var(--taupe);">1.04 MB</span></a>
-            <a href="./downloads/MG_%E8%A2%AB%E4%B8%AD%E5%9C%8B%E6%94%B6%E8%B3%BC%E5%BE%8C%E4%B9%8B%E5%83%B9%E5%80%BC%E8%BD%89%E8%AE%8A_%E5%AE%8C%E6%95%B4%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E5%AE%9A%E7%A8%BF.pdf" download="MG_被中國收購後之價值轉變_完整研究報告定稿.pdf" style="display:flex;justify-content:space-between;align-items:center;padding:9px 13px;background:var(--ivory);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:6px;text-decoration:none;color:var(--espresso);font-weight:700;font-size:14.5px;"><span>↓ PDF 完整報告 (.pdf｜25 頁)</span><span style="font-family:var(--font-mono);font-size:12.5px;color:var(--taupe);">1.84 MB</span></a>
-            <a href="./downloads/MG_%E8%A2%AB%E4%B8%AD%E5%9C%8B%E6%94%B6%E8%B3%BC%E5%BE%8C%E4%B9%8B%E5%83%B9%E5%80%BC%E8%BD%89%E8%AE%8A_%E5%8B%95%E6%85%8B%E8%A9%95%E5%83%B9%E8%A8%88%E7%AE%97%E6%A8%A1%E5%9E%8B.xlsx" download="MG_被中國收購後之價值轉變_動態評價計算模型.xlsx" style="display:flex;justify-content:space-between;align-items:center;padding:9px 13px;background:var(--ivory);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:6px;text-decoration:none;color:var(--espresso);font-weight:700;font-size:14.5px;"><span>↓ Excel 動態評價模型 (.xlsx｜7 工作表)</span><span style="font-family:var(--font-mono);font-size:12.5px;color:var(--taupe);">48 KB</span></a>
-            <a href="./downloads/MG_%E8%A2%AB%E4%B8%AD%E5%9C%8B%E6%94%B6%E8%B3%BC%E5%BE%8C%E4%B9%8B%E5%83%B9%E5%80%BC%E8%BD%89%E8%AE%8A_15%E5%88%86%E9%90%98%E5%85%A8%E8%9E%A2%E5%B9%95%E7%B0%A1%E5%A0%B1PPT.html" download="MG_被中國收購後之價值轉變_15分鐘全螢幕簡報PPT.html" style="display:flex;justify-content:space-between;align-items:center;padding:9px 13px;background:var(--ivory);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:6px;text-decoration:none;color:var(--espresso);font-weight:700;font-size:14.5px;"><span>↓ 離線簡報 PPT (.html｜16 頁無按鍵)</span><span style="font-family:var(--font-mono);font-size:12.5px;color:var(--taupe);">1.33 MB</span></a>
-            <a href="./downloads/MG_%E8%A2%AB%E4%B8%AD%E5%9C%8B%E6%94%B6%E8%B3%BC%E5%BE%8C%E4%B9%8B%E5%83%B9%E5%80%BC%E8%BD%89%E8%AE%8A_15%E5%88%86%E9%90%98%E9%9B%99%E8%AC%9B%E8%80%85%E8%AC%9B%E7%A8%BF.docx" download="MG_被中國收購後之價值轉變_15分鐘雙講者講稿.docx" style="display:flex;justify-content:space-between;align-items:center;padding:9px 13px;background:var(--ivory);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:6px;text-decoration:none;color:var(--espresso);font-weight:700;font-size:14.5px;"><span>↓ Word 15 分鐘講稿 (.docx)</span><span style="font-family:var(--font-mono);font-size:12.5px;color:var(--taupe);">46 KB</span></a>
+          <div class="callout-title" style="margin-bottom:10px;">最新定稿全套檔案一鍵下載（Word・PDF・Excel・離線簡報・講稿）</div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:9px;">
+            <a href="./downloads/MG_Valuation_All_Files.zip" download="MG_被中國收購後之價值轉變_全套5檔打包.zip" onclick="forceDownload(event, this)" style="grid-column:1 / -1;display:flex;justify-content:space-between;align-items:center;padding:11px 15px;background:var(--espresso);border:1px solid var(--espresso);border-left:5px solid var(--gold);border-radius:6px;text-decoration:none;color:#FFFDF9;font-weight:700;font-size:15.5px;cursor:pointer;"><span>↓ 一鍵打包下載全部 5 份檔案 (.zip)</span><span class="dl-meta" style="font-family:var(--font-mono);font-size:12.5px;color:#E8D5B5;">3.76 MB</span></a>
+            <a href="./downloads/MG_Valuation_Report.docx" download="MG_被中國收購後之價值轉變_完整研究報告定稿.docx" onclick="forceDownload(event, this)" style="display:flex;justify-content:space-between;align-items:center;padding:9px 13px;background:var(--ivory);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:6px;text-decoration:none;color:var(--espresso);font-weight:700;font-size:14.5px;cursor:pointer;"><span>↓ Word 完整研究報告 (.docx)</span><span class="dl-meta" style="font-family:var(--font-mono);font-size:12.5px;color:var(--taupe);">1.04 MB</span></a>
+            <a href="./downloads/MG_Valuation_Report.pdf" download="MG_被中國收購後之價值轉變_完整研究報告定稿.pdf" onclick="forceDownload(event, this)" style="display:flex;justify-content:space-between;align-items:center;padding:9px 13px;background:var(--ivory);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:6px;text-decoration:none;color:var(--espresso);font-weight:700;font-size:14.5px;cursor:pointer;"><span>↓ PDF 完整研究報告 (.pdf｜25 頁)</span><span class="dl-meta" style="font-family:var(--font-mono);font-size:12.5px;color:var(--taupe);">1.84 MB</span></a>
+            <a href="./downloads/MG_Valuation_Model.xlsx" download="MG_被中國收購後之價值轉變_動態評價計算模型.xlsx" onclick="forceDownload(event, this)" style="display:flex;justify-content:space-between;align-items:center;padding:9px 13px;background:var(--ivory);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:6px;text-decoration:none;color:var(--espresso);font-weight:700;font-size:14.5px;cursor:pointer;"><span>↓ Excel 動態評價模型 (.xlsx｜7 工作表)</span><span class="dl-meta" style="font-family:var(--font-mono);font-size:12.5px;color:var(--taupe);">48 KB</span></a>
+            <a href="./downloads/MG_Valuation_PPT_16slides.zip" download="MG_被中國收購後之價值轉變_15分鐘全螢幕簡報PPT.zip" onclick="forceDownload(event, this)" style="display:flex;justify-content:space-between;align-items:center;padding:9px 13px;background:var(--ivory);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:6px;text-decoration:none;color:var(--espresso);font-weight:700;font-size:14.5px;cursor:pointer;"><span>↓ 離線簡報 PPT 壓縮包 (.zip｜內含 16 頁 HTML)</span><span class="dl-meta" style="font-family:var(--font-mono);font-size:12.5px;color:var(--taupe);">949 KB</span></a>
+            <a href="./downloads/MG_Valuation_Script.docx" download="MG_被中國收購後之價值轉變_15分鐘雙講者講稿.docx" onclick="forceDownload(event, this)" style="display:flex;justify-content:space-between;align-items:center;padding:9px 13px;background:var(--ivory);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:6px;text-decoration:none;color:var(--espresso);font-weight:700;font-size:14.5px;cursor:pointer;"><span>↓ Word 15 分鐘雙講者講稿 (.docx)</span><span class="dl-meta" style="font-family:var(--font-mono);font-size:12.5px;color:var(--taupe);">46 KB</span></a>
           </div>
+          <div style="margin-top:8px;font-size:12.5px;color:var(--taupe);">※ 點擊任意項目將自動觸發瀏覽器下載；若於內建預覽或通訊軟體開啟，建議優先點選上方「一鍵打包下載 (.zip)」或前往 <a href="https://github.com/Austin941/mg-saab-valuation/releases/latest" target="_blank" rel="noopener" style="color:var(--walnut);font-weight:700;">GitHub Release 備用下載頁</a>。</div>
         </div>
       </header>
 
@@ -2732,6 +2734,43 @@ buildSensMatrix();
 document.querySelectorAll("#sens-matrix td[data-key]").forEach(td => {
   td.classList.toggle("selected-cell", td.getAttribute("data-key") === "2-2");
 });
+
+// 12. Reliable Force-Download (Fetch -> Octet-Stream Blob -> Native Download + Live Feedback)
+async function forceDownload(e, el) {
+  if (!window.fetch || !window.Blob || !window.URL) return;
+  if (window.location.protocol === "file:") return;
+  e.preventDefault();
+  const url = el.getAttribute("href");
+  const filename = el.getAttribute("download") || url.split("/").pop();
+  const badge = el.querySelector(".dl-meta");
+  const origText = badge ? badge.textContent : "";
+  if (el.dataset.busy === "1") return;
+  el.dataset.busy = "1";
+  if (badge) badge.textContent = "下載中…";
+  try {
+    const res = await fetch(url, { cache: "no-cache" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const buf = await res.arrayBuffer();
+    const blob = new Blob([buf], { type: "application/octet-stream" });
+    const objUrl = URL.createObjectURL(blob);
+    const tmp = document.createElement("a");
+    tmp.href = objUrl;
+    tmp.download = filename;
+    tmp.style.display = "none";
+    document.body.appendChild(tmp);
+    tmp.click();
+    document.body.removeChild(tmp);
+    setTimeout(() => URL.revokeObjectURL(objUrl), 20000);
+    if (badge) badge.textContent = "✓ 已開始下載";
+    setTimeout(() => { if (badge) badge.textContent = origText; }, 2800);
+  } catch (err) {
+    if (badge) badge.textContent = "改用直接開啟…";
+    window.location.href = url;
+    setTimeout(() => { if (badge) badge.textContent = origText; }, 2800);
+  } finally {
+    el.dataset.busy = "0";
+  }
+}
 </script>
 </body>
 </html>
