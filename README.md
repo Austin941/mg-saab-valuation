@@ -12,9 +12,10 @@
 
 | 檔案項目 | 說明 | 大小 | 下載連結 |
 |---|---|---:|---|
+| **PowerPoint 簡報檔 (16 頁)** (`PPTX`) | 由 HTML 1:1 轉換・原生可編輯文字圖表 | 990 KB | [單檔下載](https://github.com/Austin941/mg-saab-valuation/releases/latest/download/MG_Valuation_PPT_16slides.pptx) ｜ [鏡像](https://austin941.github.io/mg-saab-valuation/downloads/MG_Valuation_PPT_16slides.pptx) |
+| **16 頁離線網頁簡報** (`HTML`) | 瀏覽器單檔直開・無按鍵全螢幕投影版 | 1.33 MB | [單檔下載](https://github.com/Austin941/mg-saab-valuation/releases/latest/download/MG_Valuation_PPT_16slides.html) ｜ [鏡像](https://austin941.github.io/mg-saab-valuation/downloads/MG_Valuation_PPT_16slides.html) |
 | **Word 完整研究報告** (`DOCX`) | 可編輯定稿版・含全部章節與圖表 | 1.04 MB | [單檔下載](https://github.com/Austin941/mg-saab-valuation/releases/latest/download/MG_Valuation_Report.docx) ｜ [鏡像](https://austin941.github.io/mg-saab-valuation/downloads/MG_Valuation_Report.docx) |
 | **PDF 完整研究報告** (`PDF`) | 25 頁精排定稿・適合列印與繳交 | 1.84 MB | [單檔下載](https://github.com/Austin941/mg-saab-valuation/releases/latest/download/MG_Valuation_Report.pdf) ｜ [鏡像](https://austin941.github.io/mg-saab-valuation/downloads/MG_Valuation_Report.pdf) |
 | **Excel 動態評價模型** (`XLSX`) | 7 工作表全連動公式・零錯誤稽核 | 48 KB | [單檔下載](https://github.com/Austin941/mg-saab-valuation/releases/latest/download/MG_Valuation_Model.xlsx) ｜ [鏡像](https://austin941.github.io/mg-saab-valuation/downloads/MG_Valuation_Model.xlsx) |
-| **16 頁離線大字簡報 PPT** (`HTML`) | 單檔直開・無按鍵全螢幕投影版 | 1.33 MB | [單檔下載](https://github.com/Austin941/mg-saab-valuation/releases/latest/download/MG_Valuation_PPT_16slides.html) ｜ [鏡像](https://austin941.github.io/mg-saab-valuation/downloads/MG_Valuation_PPT_16slides.html) |
 | **Word 15 分鐘雙講者講稿** (`DOCX`) | 16 頁逐字對照・含 5 題 Q&A 防禦 | 46 KB | [單檔下載](https://github.com/Austin941/mg-saab-valuation/releases/latest/download/MG_Valuation_Script.docx) ｜ [鏡像](https://austin941.github.io/mg-saab-valuation/downloads/MG_Valuation_Script.docx) |
-| **全部 5 檔一次打包** (`ZIP`) | 內含上述全部 5 份最新版檔案 | 3.76 MB | [全套打包下載](https://github.com/Austin941/mg-saab-valuation/releases/latest/download/MG_Valuation_All_Files.zip) ｜ [鏡像](https://austin941.github.io/mg-saab-valuation/downloads/MG_Valuation_All_Files.zip) |
+| **全部 6 檔一次打包** (`ZIP`) | 內含上述全部 6 份最新版檔案 | 4.72 MB | [全套打包下載](https://github.com/Austin941/mg-saab-valuation/releases/latest/download/MG_Valuation_All_Files.zip) ｜ [鏡像](https://austin941.github.io/mg-saab-valuation/downloads/MG_Valuation_All_Files.zip) |
