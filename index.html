@@ -2739,8 +2739,8 @@
 
         <h2 class="sub-title">一、16 頁大字體簡報即時預覽（點畫面左右側即可翻頁）</h2>
         <div class="no-print" style="background:var(--ivory);border:1px solid var(--border);border-top:4px solid var(--gold);border-radius:10px;padding:12px;margin:10px 0 18px;box-shadow:var(--shadow-sm);">
-          <div style="position:relative;width:100%;aspect-ratio:16 / 9;border-radius:6px;overflow:hidden;border:1px solid var(--border);background:var(--espresso);">
-            <iframe src="./ppt.html" title="MG 被中國收購後之價值轉變 16 頁線上簡報預覽" loading="lazy" style="width:100%;height:100%;border:0;display:block;"></iframe>
+          <div id="ppt-preview-wrap" style="position:relative;width:100%;aspect-ratio:16 / 9;border-radius:6px;overflow:hidden;border:1px solid var(--border);background:var(--espresso);">
+            <iframe id="ppt-preview-frame" src="./ppt.html" title="MG 被中國收購後之價值轉變 16 頁線上簡報預覽" style="position:absolute;top:0;left:0;width:1366px;height:768px;border:0;display:block;transform-origin:top left;"></iframe>
           </div>
           <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;">
             <span style="font-size:13px;color:var(--taupe);">提示：點擊簡報右側前往下一頁、左側返回上一頁；按鍵盤 ← / → 或點右側全螢幕開啟更清晰。</span>
@@ -3136,6 +3136,27 @@ async function forceDownload(e, el) {
     el.dataset.busy = "0";
   }
 }
+
+// 13. Scale 1366x768 desktop deck preview iframe proportionally into 16:9 wrapper
+(function initDeckPreviewScale() {
+  function syncScale() {
+    const wrap = document.getElementById("ppt-preview-wrap");
+    const frame = document.getElementById("ppt-preview-frame");
+    if (!wrap || !frame || !wrap.clientWidth) return;
+    const scale = wrap.clientWidth / 1366;
+    frame.style.transform = "scale(" + scale.toFixed(6) + ")";
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", syncScale);
+  } else {
+    syncScale();
+  }
+  window.addEventListener("resize", syncScale);
+  if (typeof ResizeObserver === "function") {
+    const wrap = document.getElementById("ppt-preview-wrap");
+    if (wrap) new ResizeObserver(syncScale).observe(wrap);
+  }
+})();
 </script>
 </body>
 </html>
